@@ -14,7 +14,7 @@
   | [Multiplayer social deduction game](https://github.com/NordBen/KillerCamp) | Unity, C#, Netcode for GameObjects | Team of 5 |
   | [Still Winter (VR horror)](https://github.com/iHateThisName/GL4) | Unity, C#, VR | Team of 14-16 |
   | [Project Gravity](https://store.steampowered.com/app/3482490/Project_Gravity/) (released on Steam) | Unity, C# | Team of 5 |
-  | [Ability framework on ECS]() | Java, JSON, Hytale modding API | Solo / AI Assisted |
+  | [Ability framework on ECS](https://github.com/Antirr/AntirAbilityFramework) | Java, JSON, Hytale modding API | Solo / AI Assisted |
   | [Simple rendering engine](https://github.com/Antirr/Rendering-Engine) | C++, Flecs | Solo |
 
   #### Still Winter trailer
