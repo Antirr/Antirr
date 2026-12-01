@@ -17,6 +17,9 @@
   | [Ability framework on ECS]() | Java, JSON, Hytale modding API | Solo / AI Assisted |
   | [Simple rendering engine]() | C++ | Solo |
 
+  #### Still Winter trailer
+  [![Still Winter trailer](https://img.youtube.com/vi/tCQBimeDCpc/maxresdefault.jpg)](https://www.youtube.com/watch?v=tCQBimeDCpc)
+
   📫 [LinkedIn](https://www.linkedin.com/in/benjamin-bruaset/)
 
 <!--
