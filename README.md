@@ -9,7 +9,7 @@
 
   | Project | Tech | Team |
   |---|---|---|
-  | [Dynamic combo ability system]() | UE5, C++, GAS | Solo |
+  | [Dynamic combo ability system](https://github.com/Antirr/UE-ComboAbilitySystem) | UE5, C++, GAS | Solo |
   | [Equipment and inventory system](https://github.com/Antirr/UE-InventoryEquipment) | UE5, C++, CommonUI, MVVM | Solo |
   | [Multiplayer social deduction game](https://github.com/NordBen/KillerCamp) | Unity, C#, Netcode for GameObjects | Team of 5 |
   | [Still Winter (VR horror)](https://github.com/iHateThisName/GL4) | Unity, C#, VR | Team of 14-16 |
